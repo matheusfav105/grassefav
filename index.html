@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+  <title>Maison des Arômes — Prototype</title>
+  <link rel="stylesheet" href="./styles/style.css"/>
+</head>
+<body>
+  <div id="overlay">
+    <div class="logo">Maison des Arômes</div>
+    <p class="subtitle">Você é aprendiz de perfumista em uma grande maison, nos jardins de Grasse.</p>
+    <button id="startBtn">Entrar no Jardim</button>
+    <p class="tiny">Desktop: WASD para mover, mouse para olhar, E interagir. Mobile: joystick esquerdo para mover, arraste à direita para olhar, toque no botão para interagir.</p>
+  </div>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div id="clock">06:00</div>
+    <div id="mission"></div>
+    <div id="inventory"></div>
+    <div id="interactHint" class="hint hidden">Toque / E para interagir</div>
+  </div>
+
+  <!-- Mobile controls -->
+  <div id="mobileControls" class="hidden">
+    <div id="joystickBase"><div id="joystickStick"></div></div>
+    <button id="actionBtn">Interagir</button>
+  </div>
+
+  <!-- Stylized hands overlay -->
+  <div id="hands" class="hidden">
+    <div class="hand left">🖐️</div>
+    <div class="hand right">🖐️</div>
+  </div>
+
+  <!-- Bottle viewer -->
+  <canvas id="bottleCanvas"></canvas>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
